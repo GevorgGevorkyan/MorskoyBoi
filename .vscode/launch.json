@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Dart: Морской бой",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "console": "terminal",
+      "args": []
+    }
+  ]
+}
+
